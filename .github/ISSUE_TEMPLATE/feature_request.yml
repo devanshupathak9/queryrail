@@ -1,0 +1,20 @@
+name: Feature request
+description: Suggest a new policy option, check or integration
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the use case, including the SQL you want allowed or rejected.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Policy option names, violation codes, example queries.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

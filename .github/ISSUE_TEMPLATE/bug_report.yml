@@ -1,0 +1,36 @@
+name: Bug report
+description: Something behaves wrongly (a false rejection, a crash, a wrong rewrite)
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Is it a security bypass** (a query QueryRail allows but should reject)?
+        Please do **not** file it here. Use "Report a vulnerability" under the Security tab (see SECURITY.md).
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect and what did you get?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: The policy, the SQL, the scope and the result (`result.to_dict()` is ideal).
+      render: python
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `python -c "import sys, queryrail, sqlglot; print(queryrail.__version__, sqlglot.__version__, sys.version)"`
+    validations:
+      required: true
+  - type: input
+    id: dialect
+    attributes:
+      label: SQL dialect
+      placeholder: postgres

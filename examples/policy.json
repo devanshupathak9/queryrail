@@ -1,0 +1,27 @@
+{
+  "dialect": "postgres",
+  "scope_column": "tenant_id",
+  "scope_mode": "strict",
+  "tables": {
+    "orders": {
+      "operations": ["SELECT", "UPDATE"],
+      "read_columns": ["id", "tenant_id", "status", "total_amount", "notes"],
+      "update_columns": ["status", "notes"],
+      "require_primary_key_on_update": true,
+      "column_rules": {
+        "status": { "allowed_values": ["pending", "confirmed", "cancelled"] },
+        "notes": { "max_length": 500 }
+      }
+    },
+    "countries": {
+      "read_columns": ["code", "name"],
+      "require_scope": false
+    }
+  },
+  "safety": {
+    "allow_joins": true,
+    "max_joins": 2,
+    "require_limit": true,
+    "max_limit": 200
+  }
+}
