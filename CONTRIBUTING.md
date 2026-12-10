@@ -28,9 +28,9 @@ Python 3.10 or newer is required.
 | Type-check          | `mypy`                                    |
 | Build + check       | `python -m build && twine check --strict dist/*` |
 
-CI runs all of the above on Python 3.10-3.15, against both the newest sqlglot and the oldest one
-QueryRail supports (`pip install -e ".[test]" "sqlglot==26.1.0"` reproduces the latter). Warnings
-are turned into errors in the test suite, so a new sqlglot deprecation shows up as a failure.
+Run the checks locally before opening a pull request. To test against the oldest supported
+`sqlglot` release, run `pip install -e ".[test]" "sqlglot==26.1.0"`. Warnings are turned into
+errors in the test suite, so a new `sqlglot` deprecation shows up as a failure.
 
 ## Project layout
 
@@ -69,6 +69,5 @@ examples/          Runnable demo and a sample JSON policy (both covered by tests
 
 ## Releasing (maintainers)
 
-1. Bump `__version__` in `src/queryrail/__init__.py` and move the changelog entries under the new version.
-2. Tag the commit `vX.Y.Z` and push the tag. The `release` workflow builds the distributions and
-   publishes them to PyPI through trusted publishing.
+Releases are performed manually from a local checkout — see [RELEASING.md](RELEASING.md) for the
+full checklist (tests, version bump, build, `twine upload`, and git tagging).

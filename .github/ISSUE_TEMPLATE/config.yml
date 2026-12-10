@@ -1,5 +1,0 @@
-blank_issues_enabled: false
-contact_links:
-  - name: Question or usage help
-    url: https://github.com/devanshupathak9/queryrail/discussions
-    about: Ask in Discussions (enable them in the repo settings) rather than opening an issue.
