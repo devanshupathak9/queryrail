@@ -5,6 +5,8 @@
 **AST-based guardrails for LLM-generated SQL.**
 Let an AI agent run `SELECT`, and carefully scoped `INSERT` / `UPDATE`, without letting it touch what it shouldn't.
 
+[![PyPI](https://img.shields.io/pypi/v/queryrail.svg)](https://pypi.org/project/queryrail/)
+[![CI](https://github.com/devanshupathak9/queryrail/actions/workflows/ci.yml/badge.svg)](https://github.com/devanshupathak9/queryrail/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14%20%7C%203.15-blue.svg)
 ![Typed](https://img.shields.io/badge/typing-typed-informational.svg)
@@ -88,8 +90,7 @@ call and no database round-trip.
 pip install queryrail
 ```
 
-> The package is not published to PyPI yet. Until then, install from a checkout:
-> `pip install -e .` (or `pip install -e ".[dev]"` to get the development tools).
+To work on QueryRail itself, install from a checkout instead: `pip install -e ".[dev]"`.
 
 Requires Python 3.10+ and `sqlglot>=26.1.0` (installed automatically).
 

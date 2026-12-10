@@ -58,7 +58,7 @@ examples/          Runnable demo and a sample JSON policy (both covered by tests
   spellings in the stage code and run the test matrix before relying on a new node type.
 - Style is enforced by ruff and mypy (strict). Public functions and classes need type hints and a
   docstring.
-- Update `CHANGELOG.md` under the "Unreleased" heading for user-visible changes.
+- Update `CHANGELOG.md` under an "Unreleased" heading (add one above the latest release) for user-visible changes.
 
 ## Pull requests
 
